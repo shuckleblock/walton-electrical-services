@@ -197,6 +197,7 @@
       <nav class="site-nav" aria-label="Primary navigation">
         <a class="site-nav__link" href="./index.html">Home</a>
         <a class="site-nav__link" href="./services.html">Services</a>
+        <a class="site-nav__link" href="./panel-simulator.html">Panel Simulator</a>
         <a class="site-nav__link" href="./dispatch.html" aria-current="page">Dispatch &amp; Estimate</a>
         <a class="site-nav__link" href="./reviews.html">Reviews</a>
         <a class="site-nav__link" href="./visit.html">Visit &amp; FAQ</a>
@@ -221,6 +222,7 @@
       <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
         <a class="mobile-drawer__link" href="./index.html">Home</a>
         <a class="mobile-drawer__link" href="./services.html">Services</a>
+        <a class="mobile-drawer__link" href="./panel-simulator.html">Panel Simulator</a>
         <a class="mobile-drawer__link" href="./dispatch.html" aria-current="page">Dispatch &amp; Estimate</a>
         <a class="mobile-drawer__link" href="./reviews.html">Reviews</a>
         <a class="mobile-drawer__link" href="./visit.html">Visit &amp; FAQ</a>
@@ -250,172 +252,13 @@
       </div>
     </section>
 
-    <!-- Interactive Home Breaker Panel Simulator -->
-    <section class="section section--breaker" id="breaker-simulator" aria-labelledby="breaker-sim-heading">
+    <section class="section" style="padding: 28px 0 0;">
       <div class="container">
-        <div class="section-header" style="margin-bottom: 32px;">
-          <span class="eyebrow">Interactive Diagnostic &middot; 200A Residential Load Center</span>
-          <h2 id="breaker-sim-heading">Home Breaker Panel Simulator</h2>
-          <p class="lead">
-            Flip the switch that tripped in your home to see what typically causes that fault, what is safe to check before touching the panel, and automatically pre-fill the 24/7 dispatch form below.
-          </p>
-        </div>
-
-        <div class="breaker-sim__grid">
-          <!-- Tactile Dark-Steel Load Center -->
-          <div class="breaker-panel-box" role="region" aria-label="Interactive 200A home breaker panel">
-            <div class="breaker-panel__plate">
-              <div>
-                <span class="breaker-panel__model">WALTON LOAD CENTER &middot; NEMA 1</span>
-                <span class="breaker-panel__rating">200A MAX &middot; 120/240V AC &middot; 60Hz</span>
-              </div>
-              <div class="breaker-panel__controls">
-                <span class="breaker-panel__counter" id="breaker-trip-counter" aria-live="polite">ALL NOMINAL</span>
-                <button class="breaker-panel__reset" id="breaker-reset-all" type="button" hidden>Reset All</button>
-              </div>
-            </div>
-
-            <div class="breaker-panel__bus">
-              <!-- Breaker 1: MAIN 200A -->
-              <button class="breaker-row breaker-row--main" type="button" data-breaker-id="main-200a" aria-pressed="false">
-                <span class="breaker-row__info">
-                  <span class="breaker-led" aria-hidden="true"></span>
-                  <span class="breaker-row__labels">
-                    <span class="breaker-row__name">MAIN 200A</span>
-                    <span class="breaker-row__spec">240V &middot; SERVICE ENTRANCE &middot; 2-POLE</span>
-                  </span>
-                </span>
-                <span class="breaker-switch" aria-hidden="true">
-                  <span class="breaker-switch__state">ON</span>
-                  <span class="breaker-switch__track">
-                    <span class="breaker-switch__handle"></span>
-                  </span>
-                </span>
-              </button>
-
-              <div class="breaker-panel__divider" aria-hidden="true">
-                <span>BRANCH CIRCUITS</span>
-                <span>BUSBAR L1 / L2</span>
-              </div>
-
-              <!-- Breaker 2: KITCHEN GFCI 20A -->
-              <button class="breaker-row" type="button" data-breaker-id="kitchen-20a" aria-pressed="false">
-                <span class="breaker-row__info">
-                  <span class="breaker-led" aria-hidden="true"></span>
-                  <span class="breaker-row__labels">
-                    <span class="breaker-row__name">KITCHEN GFCI 20A</span>
-                    <span class="breaker-row__spec">120V &middot; COUNTERTOP / SMALL APPLIANCE</span>
-                  </span>
-                </span>
-                <span class="breaker-switch" aria-hidden="true">
-                  <span class="breaker-switch__state">ON</span>
-                  <span class="breaker-switch__track">
-                    <span class="breaker-switch__handle"></span>
-                  </span>
-                </span>
-              </button>
-
-              <!-- Breaker 3: A/C CONDENSER 40A -->
-              <button class="breaker-row" type="button" data-breaker-id="ac-40a" aria-pressed="false">
-                <span class="breaker-row__info">
-                  <span class="breaker-led" aria-hidden="true"></span>
-                  <span class="breaker-row__labels">
-                    <span class="breaker-row__name">A/C CONDENSER 40A</span>
-                    <span class="breaker-row__spec">240V &middot; OUTDOOR HVAC COMPRESSOR</span>
-                  </span>
-                </span>
-                <span class="breaker-switch" aria-hidden="true">
-                  <span class="breaker-switch__state">ON</span>
-                  <span class="breaker-switch__track">
-                    <span class="breaker-switch__handle"></span>
-                  </span>
-                </span>
-              </button>
-
-              <!-- Breaker 4: EV CHARGER 50A -->
-              <button class="breaker-row" type="button" data-breaker-id="ev-50a" aria-pressed="false">
-                <span class="breaker-row__info">
-                  <span class="breaker-led" aria-hidden="true"></span>
-                  <span class="breaker-row__labels">
-                    <span class="breaker-row__name">EV CHARGER 50A</span>
-                    <span class="breaker-row__spec">240V &middot; NEMA 14-50 / LEVEL 2 GARAGE</span>
-                  </span>
-                </span>
-                <span class="breaker-switch" aria-hidden="true">
-                  <span class="breaker-switch__state">ON</span>
-                  <span class="breaker-switch__track">
-                    <span class="breaker-switch__handle"></span>
-                  </span>
-                </span>
-              </button>
-
-              <!-- Breaker 5: LIVING / LIGHTING 15A -->
-              <button class="breaker-row" type="button" data-breaker-id="living-15a" aria-pressed="false">
-                <span class="breaker-row__info">
-                  <span class="breaker-led" aria-hidden="true"></span>
-                  <span class="breaker-row__labels">
-                    <span class="breaker-row__name">LIVING / LIGHTING 15A</span>
-                    <span class="breaker-row__spec">120V &middot; AFCI BRANCH &amp; PENDANT CIRCUITS</span>
-                  </span>
-                </span>
-                <span class="breaker-switch" aria-hidden="true">
-                  <span class="breaker-switch__state">ON</span>
-                  <span class="breaker-switch__track">
-                    <span class="breaker-switch__handle"></span>
-                  </span>
-                </span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Live Circuit Diagnostic Readout -->
-          <div class="breaker-diag" id="breaker-diag" aria-live="polite">
-            <div class="breaker-diag__head">
-              <span class="breaker-diag__badge" id="breaker-diag-badge">PANEL STATUS &middot; NOMINAL</span>
-              <span class="breaker-diag__spec" id="breaker-diag-spec">120/240V &middot; 5 CIRCUITS ONLINE</span>
-            </div>
-
-            <h3 class="breaker-diag__title" id="breaker-diag-title">
-              Tap any breaker switch to inspect a tripped circuit.
-            </h3>
-
-            <div class="breaker-diag__blocks">
-              <div class="breaker-diag__block">
-                <span class="breaker-diag__label">01 &middot; What Causes This Trip</span>
-                <p id="breaker-diag-cause">
-                  Breakers trip to protect your home’s wiring from overloads, ground faults, arcing, or worn internal thermal-magnetic mechanisms. Select a breaker on the steel panel to view its specific failure profile.
-                </p>
-              </div>
-
-              <div class="breaker-diag__block">
-                <span class="breaker-diag__label">02 &middot; Safe to Check Yourself</span>
-                <p id="breaker-diag-safe">
-                  Stand on a dry surface, keep one hand clear of the metal enclosure, and never force a breaker handle that feels warm, buzzes, or immediately snaps back to center/off.
-                </p>
-              </div>
-
-              <div class="breaker-diag__block breaker-diag__block--alert">
-                <span class="breaker-diag__label">03 &middot; When to Call Darryl 24/7</span>
-                <p id="breaker-diag-call">
-                  If a main breaker trips, a branch breaker trips immediately upon reset, or you smell hot plastic or hear crackling, call Darryl Walton directly at <strong>(512) 825-2873</strong> — answered 24/7 in Round Rock.
-                </p>
-              </div>
-            </div>
-
-            <div class="breaker-prefill-note" id="breaker-prefill-note" hidden>
-              <span class="breaker-prefill-note__dot" aria-hidden="true"></span>
-              <span id="breaker-prefill-text">Dispatch form below pre-filled with your tripped circuit details.</span>
-            </div>
-
-            <div class="breaker-diag__actions">
-              <a class="btn btn--primary" href="tel:+15128252873">
-                Call Darryl 24/7 &middot; (512) 825-2873
-              </a>
-              <button class="btn btn--outline-light" id="breaker-jump-form" type="button">
-                Open Pre-Filled Dispatch Form &darr;
-              </button>
-            </div>
-          </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; background: var(--bg-paper); border: 2px solid var(--border-stone-strong); border-left: 5px solid var(--amber); border-radius: var(--radius-sm);">
+          <span style="font-size: 0.9375rem; color: var(--ink-secondary);">
+            <strong style="color: var(--ink-primary);">Not sure which breaker tripped or if it’s safe to reset?</strong> Test it on our interactive 200A panel first.
+          </span>
+          <a class="btn btn--dark" href="./panel-simulator.html" style="padding: 9px 16px; font-size: 0.92rem;">Open 200A Panel Simulator &rarr;</a>
         </div>
       </div>
     </section>
@@ -663,6 +506,7 @@
           <ul class="footer-links">
             <li><a href="./index.html">Home</a></li>
             <li><a href="./services.html">Services</a></li>
+            <li><a href="./panel-simulator.html">200A Panel Simulator</a></li>
             <li><a href="./dispatch.html">Dispatch &amp; Estimator</a></li>
             <li><a href="./reviews.html">5.0&#9733; Client Stories</a></li>
             <li><a href="./visit.html">Service Area &amp; FAQ</a></li>
@@ -700,6 +544,6 @@
     </div>
   </footer>
 
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=2" defer></script>
 </body>
 </html>

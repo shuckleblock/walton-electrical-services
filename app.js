@@ -164,6 +164,44 @@
     hazardCheckboxes.forEach(function (box) {
       box.addEventListener('change', updateHazardBanner);
     });
+
+    // Pre-fill from panel-simulator.html (?breakers=main-200a,kitchen-20a)
+    var requestedBreakers = params.get('breakers');
+    if (requestedBreakers) {
+      var BREAKER_LABELS = {
+        'main-200a': "MAIN 200A breaker tripped (whole-home power loss / won't hold).",
+        'kitchen-20a': 'KITCHEN GFCI 20A breaker tripped (countertop outlets dead).',
+        'ac-40a': 'A/C CONDENSER 40A breaker tripped (240V outdoor HVAC circuit).',
+        'ev-50a': 'EV CHARGER 50A breaker tripped (garage 240V Level 2 circuit).',
+        'living-15a': 'LIVING / LIGHTING 15A breaker tripped (AFCI branch / lighting out).'
+      };
+      var ids = requestedBreakers
+        .split(',')
+        .map(function (s) { return s.trim(); })
+        .filter(Boolean);
+      if (ids.length) {
+        selectMode('emergency');
+        var lines = ids.map(function (id) {
+          return BREAKER_LABELS[id] || id;
+        });
+        var summaryEl = document.getElementById('em-summary');
+        if (summaryEl && !summaryEl.value) {
+          summaryEl.value =
+            '[Breaker Panel Simulator] Tripped circuit' +
+            (lines.length > 1 ? 's' : '') +
+            ': ' +
+            lines.join(' | ') +
+            ' Requesting 24/7 diagnostic callback from Darryl Walton.';
+        }
+        var breakerBox = document.querySelector(
+          '[data-hazard-check][value*="Breaker tripped"], [data-hazard-check][value*="refuses to reset"]'
+        );
+        if (breakerBox && !breakerBox.checked) {
+          breakerBox.checked = true;
+        }
+      }
+    }
+
     updateHazardBanner();
 
     // --- Emergency Callback Form Submission ---
@@ -545,7 +583,9 @@
             return BREAKER_PROFILES[id] ? BREAKER_PROFILES[id].name : id;
           })
           .join(', ');
-        prefillText.textContent = 'Dispatch form pre-filled with: ' + names;
+        prefillText.textContent = summaryField
+          ? 'Dispatch form pre-filled with: ' + names
+          : 'Ready to pre-fill dispatch form with: ' + names;
         prefillNote.hidden = false;
       }
     }
@@ -614,14 +654,20 @@
 
     if (jumpFormBtn) {
       jumpFormBtn.addEventListener('click', function () {
+        var target = document.getElementById('emergency-form') || document.getElementById('triage-console');
+        if (!target) {
+          var url = './dispatch.html?mode=emergency';
+          if (trippedIds.length) {
+            url += '&breakers=' + encodeURIComponent(trippedIds.join(','));
+          }
+          window.location.href = url;
+          return;
+        }
         var tabEmergency = document.getElementById('tab-emergency');
         if (tabEmergency && tabEmergency.getAttribute('aria-selected') !== 'true') {
           tabEmergency.click();
         }
-        var target = document.getElementById('emergency-form') || document.getElementById('triage-console');
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         var nameInput = document.getElementById('em-name');
         if (nameInput) {
           setTimeout(function () {

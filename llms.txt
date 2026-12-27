@@ -34,6 +34,7 @@
 ## Site Pages
 - [Home](https://waltonelectricalservices.com/): Overview of 24/7 electrical services in Round Rock, TX, emergency callout details, and verified 5.0-star reputation.
 - [Services](https://waltonelectricalservices.com/services.html): Detailed breakdown of 24/7 breaker & panel repair, custom/vintage fixture installation, recessed & architectural lighting, EV chargers & dedicated circuits, and troubleshooting & safety inspections.
+- [200A Breaker Panel Simulator](https://waltonelectricalservices.com/panel-simulator.html): Interactive 200A residential load center diagnostic tool that explains tripped circuits and pre-fills the 24/7 dispatch form.
 - [24/7 Emergency Dispatch](https://waltonelectricalservices.com/dispatch.html): Direct late-night and weekend emergency response information for power outages, failed breakers, and urgent electrical hazards.
 - [Customer Reviews](https://waltonelectricalservices.com/reviews.html): Verified 5.0-star Google reviews from Round Rock homeowners highlighting 1:20 AM service, weekend breaker restoration, and vintage fixture craftsmanship.
 - [Contact & FAQ](https://waltonelectricalservices.com/visit.html): Round Rock shop location (1301 A W Grimes Blvd), Williamson County coverage, scheduling estimates, and answers to common 24/7 electrical questions.
