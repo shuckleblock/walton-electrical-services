@@ -1,0 +1,33 @@
+# robots.txt for Walton Electrical Services, LLC
+# https://waltonelectricalservices.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Traditional Search Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Search & Answer Engine Crawlers (AEO / GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://waltonelectricalservices.com/sitemap.xml
