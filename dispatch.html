@@ -163,7 +163,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="stylesheet" href="./styles.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -265,7 +265,7 @@
 
     <section class="section" id="triage-console" style="padding-top: 24px;">
       <div class="container">
-        <div class="triage-shell">
+        <div class="triage-switcher">
           <div class="triage-tabs" role="tablist" aria-label="Dispatch mode selector">
             <button class="triage-tab" id="tab-emergency" type="button" role="tab" aria-selected="true" aria-controls="panel-emergency">
               <span class="triage-tab__kicker">Mode 01 &middot; 24/7 urgent</span>
@@ -276,6 +276,10 @@
               <span class="triage-tab__title">Project scope &amp; planning estimator</span>
             </button>
           </div>
+          <span class="triage-switcher__label">Select one mode &mdash; form updates below</span>
+        </div>
+
+        <div class="triage-shell">
 
           <!-- PANEL 1: EMERGENCY -->
           <div class="triage-panel" id="panel-emergency" role="tabpanel" aria-labelledby="tab-emergency">
