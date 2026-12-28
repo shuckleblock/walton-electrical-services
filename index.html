@@ -156,8 +156,8 @@
   <!-- SEO_HEAD_END -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -169,7 +169,7 @@
         Custom web preview built for Darryl Walton by <strong>LocalLift Studio</strong>
       </span>
       <a class="agency-bar__cta" href="https://cal.com/eric-lee-h9ub71/local-lift" target="_blank" rel="noopener noreferrer">
-        Claim &amp; Launch Site &rarr;
+        Claim &amp; launch site &rarr;
       </a>
     </div>
   </aside>
@@ -178,13 +178,13 @@
     <div class="container site-header__inner">
       <a class="brand" href="./index.html">
         <span class="brand__mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
           </svg>
         </span>
         <span class="brand__text">
           <span class="brand__name">Walton Electrical</span>
-          <span class="brand__sub">TX LIC #31822 &middot; 24/7</span>
+          <span class="brand__sub">TDLR #31822 &middot; 24/7</span>
         </span>
       </a>
 
@@ -203,7 +203,7 @@
           (512) 825-2873
         </a>
         <button class="menu-toggle" id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
             <line x1="3" y1="7" x2="21" y2="7"/>
             <line x1="3" y1="12" x2="21" y2="12"/>
             <line x1="3" y1="17" x2="21" y2="17"/>
@@ -232,42 +232,35 @@
     <!-- Hero -->
     <section class="hero" aria-labelledby="hero-heading">
       <div class="hero__media" aria-hidden="true">
-        <img class="hero__img" src="./hero.jpg" alt="" width="1600" height="1067" loading="eager">
+        <img class="hero__img" src="./hero.jpg" alt="" width="1600" height="1067" loading="eager" fetchpriority="high" decoding="async">
         <div class="hero__scrim"></div>
       </div>
 
       <div class="container hero__inner">
         <div class="hero__content">
-          <div class="live-badge" role="status" aria-live="polite">
-            <span class="live-badge__pulse" aria-hidden="true"></span>
-            <span>24/7 ON-CALL NOW</span>
-            <span class="live-badge__sep" aria-hidden="true">|</span>
-            <span>ROUND ROCK, TX</span>
-            <span class="live-badge__sep" aria-hidden="true">|</span>
-            <span data-live-clock>Open 24 Hours</span>
+          <div class="live-status" role="status" aria-live="polite">
+            <span class="live-status__dot" aria-hidden="true"></span>
+            <span>24/7 on-call</span>
+            <span class="live-status__sep" aria-hidden="true">&middot;</span>
+            <span>Round Rock, TX</span>
+            <span class="live-status__sep" aria-hidden="true">&middot;</span>
+            <span data-live-clock>Open 24 hours</span>
           </div>
 
           <h1 class="hero__title" id="hero-heading">
-            Round Rock’s 24/7 Electrician &mdash; From 2&nbsp;PM Installs to <em>1:20&nbsp;AM</em> Rescues.
+            Round Rock’s 24/7 electrician &mdash; from 2&nbsp;PM installs to <span class="hero__time">1:20&nbsp;AM</span> rescues
           </h1>
 
           <p class="hero__sub">
-            Backed by <strong>30+ years of residential &amp; commercial experience</strong> (Est. 2016), Darryl Walton and crew handle failed breakers, dead outlets, ceiling fans, lighting, and dedicated circuits &mdash; with <strong>no upfront trip fees</strong> and straight hourly pricing, 24 hours a day.
+            Backed by <strong>30+ years of residential and commercial experience</strong> (Est. 2016), Darryl Walton and crew handle failed breakers, dead outlets, ceiling fans, lighting, and dedicated circuits &mdash; with <strong>no upfront trip fees</strong> and straight hourly pricing.
           </p>
-
-          <div class="trade-plates" aria-label="Verified trade credentials">
-            <span class="trade-plate">TX TDLR LIC #31822</span>
-            <span class="trade-plate">30+ YRS IN THE TRADE</span>
-            <span class="trade-plate">NO UPFRONT TRIP FEES</span>
-            <span class="trade-plate">RESIDENTIAL &amp; COMMERCIAL</span>
-          </div>
 
           <div class="hero__actions">
             <a class="btn btn--primary" href="tel:+15128252873">
               Call Darryl 24/7 &middot; (512) 825-2873
             </a>
             <a class="btn btn--outline-light" href="./dispatch.html">
-              Emergency Triage &amp; Estimator
+              Emergency triage &amp; estimator
             </a>
           </div>
 
@@ -277,11 +270,11 @@
                 <span class="proof-stat__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
                 5.0 / 5.0
               </div>
-              <div class="proof-stat__label">22 straight 5-star Google reviews</div>
+              <div class="proof-stat__label">22 five-star Google reviews</div>
             </div>
             <div>
-              <div class="proof-stat__value">30+ YEARS</div>
-              <div class="proof-stat__label">Residential &amp; commercial trade craft</div>
+              <div class="proof-stat__value">30+ years</div>
+              <div class="proof-stat__label">Residential &amp; commercial craft</div>
             </div>
             <div>
               <div class="proof-stat__value">TDLR #31822</div>
@@ -292,64 +285,60 @@
 
         <aside class="hero__telemetry" aria-label="Dispatch specifications">
           <div class="telemetry__head">
-            <span>Walton Field Spec Sheet</span>
-            <span>TX LIC #31822</span>
+            <span>Field spec sheet</span>
+            <span>TDLR #31822</span>
           </div>
           <ul class="telemetry__list">
             <li class="telemetry__item">
-              <span class="telemetry__key">Lead Electrician</span>
-              <span class="telemetry__val">Darryl Walton &amp; Crew</span>
+              <span class="telemetry__key">Lead electrician</span>
+              <span class="telemetry__val">Darryl Walton &amp; crew</span>
             </li>
             <li class="telemetry__item">
-              <span class="telemetry__key">Direct 24/7 Line</span>
+              <span class="telemetry__key">Direct 24/7 line</span>
               <span class="telemetry__val"><a href="tel:+15128252873">(512) 825-2873</a></span>
             </li>
             <li class="telemetry__item">
-              <span class="telemetry__key">Pricing Policy</span>
-              <span class="telemetry__val">No Upfront Fee &middot; Fair Hourly</span>
+              <span class="telemetry__key">Pricing policy</span>
+              <span class="telemetry__val">$0 upfront &middot; Fair hourly</span>
             </li>
             <li class="telemetry__item">
-              <span class="telemetry__key">Trade Experience</span>
-              <span class="telemetry__val">30+ Yrs (Est. 2016)</span>
+              <span class="telemetry__key">Verified late call</span>
+              <span class="telemetry__val">1:20 AM CT completed</span>
             </li>
             <li class="telemetry__item">
-              <span class="telemetry__key">Verified Late Call</span>
-              <span class="telemetry__val">1:20 AM CT Completed</span>
-            </li>
-            <li class="telemetry__item">
-              <span class="telemetry__key">Weekend Breaker Rescue</span>
-              <span class="telemetry__val">&lt; 12 Hr Turnaround</span>
+              <span class="telemetry__key">Weekend breaker fix</span>
+              <span class="telemetry__val">&lt; 12 hr turnaround</span>
             </li>
           </ul>
         </aside>
       </div>
     </section>
 
-    <!-- Live 24/7 Dispatch Telemetry Strip -->
-    <div class="telemetry-strip" role="region" aria-label="Live 24/7 dispatch telemetry">
+    <!-- Live 24/7 Dispatch Strip -->
+    <div class="telemetry-strip" role="region" aria-label="Live 24/7 dispatch status">
       <div class="container telemetry-strip__inner">
         <div class="telemetry-strip__feed">
           <span class="filament-beacon" aria-hidden="true"></span>
-          <span class="telemetry-strip__item telemetry-strip__item--live">24/7 ON-CALL</span>
+          <span class="telemetry-strip__item telemetry-strip__item--live">24/7 on-call</span>
           <span class="telemetry-strip__dot" aria-hidden="true">&middot;</span>
-          <span class="telemetry-strip__item">TX TDLR #31822 &middot; ROUND ROCK</span>
+          <span class="telemetry-strip__item">Round Rock &amp; Williamson County</span>
           <span class="telemetry-strip__dot" aria-hidden="true">&middot;</span>
-          <span class="telemetry-strip__item telemetry-strip__item--filament">NO UPFRONT DISPATCH FEES</span>
+          <span class="telemetry-strip__item telemetry-strip__item--filament">No upfront dispatch fees</span>
         </div>
         <div class="telemetry-strip__meta">
-          <span class="telemetry-strip__clock" data-live-clock>Open 24 Hours</span>
+          <span class="telemetry-strip__clock" data-live-clock>Open 24 hours</span>
           <a class="telemetry-strip__dial" href="tel:+15128252873">(512) 825-2873</a>
         </div>
       </div>
     </div>
 
     <!-- Honest Workman Guarantee Band -->
-    <section class="section" style="padding-bottom: 0;" aria-label="Honest pricing guarantee">
+    <section class="section section--flush-bottom" aria-label="Honest pricing guarantee">
       <div class="container">
         <div class="workman-guarantee">
           <div>
-            <span class="eyebrow eyebrow--light">Straight Talk &middot; Zero Franchise Games</span>
-            <h2 class="workman-guarantee__title">No $300 trip fees. No $10,000 scare quotes for a loose outlet.</h2>
+            <span class="eyebrow eyebrow--light">Straight talk &middot; Zero franchise games</span>
+            <h2 class="workman-guarantee__title">No upfront trip fees — no inflated franchise quotes for a loose outlet</h2>
             <p class="workman-guarantee__copy">
               Big franchise trucks charge hundreds just to ring your doorbell and hand you a sales menu. When you call Walton Electrical, you talk straight to Darryl, get honest advice over the phone, and pay a fair hourly rate for clean, code-compliant work.
             </p>
@@ -357,19 +346,19 @@
           <div class="workman-guarantee__stats">
             <div class="workman-stat">
               <div class="workman-stat__num">$0</div>
-              <div class="workman-stat__label">Upfront Show-Up Fee</div>
+              <div class="workman-stat__label">Upfront show-up fee</div>
             </div>
             <div class="workman-stat">
               <div class="workman-stat__num">22 / 22</div>
-              <div class="workman-stat__label">5-Star Google Reviews</div>
+              <div class="workman-stat__label">5-star Google reviews</div>
             </div>
             <div class="workman-stat">
-              <div class="workman-stat__num">30 MIN</div>
-              <div class="workman-stat__label">Verified Outlet Fix</div>
+              <div class="workman-stat__num">30 min</div>
+              <div class="workman-stat__label">Verified outlet fix</div>
             </div>
             <div class="workman-stat">
-              <div class="workman-stat__num">24 / 7</div>
-              <div class="workman-stat__label">Real Night &amp; Weekend Crew</div>
+              <div class="workman-stat__num">24/7</div>
+              <div class="workman-stat__label">Night &amp; weekend crew</div>
             </div>
           </div>
         </div>
@@ -380,8 +369,8 @@
     <section class="section" aria-labelledby="paths-heading">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Two Lanes &middot; Same Code Standard</span>
-          <h2 id="paths-heading">Pick what you need fixed or installed today.</h2>
+          <span class="eyebrow">Two lanes &middot; Same code standard</span>
+          <h2 id="paths-heading">Pick what you need fixed or installed today</h2>
           <p class="lead">
             Whether a main breaker tripped at midnight or you need ceiling fans, outlets, recessed lighting, or a dedicated 240V EV circuit wired cleanly to code, we show up stocked and ready to work.
           </p>
@@ -390,39 +379,39 @@
         <div class="dual-grid">
           <article class="action-card action-card--emergency">
             <div>
-              <span class="action-card__tag">Lane 01 &middot; Active Fault / Outage</span>
-              <h3>24/7 Breaker &amp; Outage Dispatch</h3>
+              <span class="action-card__tag">Lane 01 &middot; Active fault or outage</span>
+              <h3>24/7 breaker &amp; outage dispatch</h3>
               <p>
                 Tripped breaker on a Friday night, half the house dark, warm panel cover, or dead circuits after hours. Run our 4-point safety check and alert Darryl directly &mdash; nights and weekends included.
               </p>
               <div class="spec-pills">
-                <span class="spec-pill">100A&ndash;200A Panels</span>
-                <span class="spec-pill">Weekend Dispatch</span>
-                <span class="spec-pill">1:20 AM Proven</span>
+                <span class="spec-pill">100A&ndash;200A panels</span>
+                <span class="spec-pill">Weekend dispatch</span>
+                <span class="spec-pill">1:20 AM proven</span>
               </div>
             </div>
             <div class="action-card__footer">
-              <a class="btn btn--primary" href="./dispatch.html?mode=emergency">Open Emergency Triage</a>
+              <a class="btn btn--primary" href="./dispatch.html?mode=emergency">Open emergency triage</a>
               <a class="btn btn--outline-light" href="tel:+15128252873">(512) 825-2873</a>
             </div>
           </article>
 
           <article class="action-card">
             <div>
-              <span class="action-card__tag">Lane 02 &middot; Installs, Repairs &amp; Upgrades</span>
-              <h3>Lighting, Fans, Outlets &amp; 240V Circuits</h3>
+              <span class="action-card__tag">Lane 02 &middot; Installs, repairs &amp; upgrades</span>
+              <h3>Lighting, fans, outlets &amp; 240V circuits</h3>
               <p>
                 Interior &amp; exterior lighting, heavy vintage fixtures, ceiling fans, dead outlets &amp; switches, dedicated 240V EV chargers, and residential or commercial electrical troubleshooting.
               </p>
               <div class="spec-pills">
-                <span class="spec-pill">Ceiling Fans &amp; Outlets</span>
-                <span class="spec-pill">240V / 50A EV Circuits</span>
-                <span class="spec-pill">Lighting &amp; Commercial</span>
+                <span class="spec-pill">Ceiling fans &amp; outlets</span>
+                <span class="spec-pill">240V / 50A EV circuits</span>
+                <span class="spec-pill">Lighting &amp; commercial</span>
               </div>
             </div>
             <div class="action-card__footer">
-              <a class="btn btn--dark" href="./dispatch.html?mode=project">Scope Estimator</a>
-              <a class="btn btn--outline" href="./services.html">All 6 Services</a>
+              <a class="btn btn--dark" href="./dispatch.html?mode=project">Scope estimator</a>
+              <a class="btn btn--outline" href="./services.html">All 6 services</a>
             </div>
           </article>
         </div>
@@ -433,54 +422,54 @@
     <section class="section section--dark" aria-labelledby="stories-heading">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow eyebrow--light">5.0&#9733; Across 22 Google Reviews</span>
-          <h2 id="stories-heading">When Round Rock homeowners call after dark, Darryl actually answers.</h2>
+          <span class="eyebrow eyebrow--light">5.0&#9733; across 22 Google reviews</span>
+          <h2 id="stories-heading">When Round Rock homeowners call after dark, Darryl actually answers</h2>
         </div>
 
         <div class="spotlight-grid">
           <article class="spotlight-feature">
             <div>
-              <span class="eyebrow eyebrow--light">Verified 5-Star Callout</span>
-              <div class="spotlight-feature__time" style="margin-top: 12px;">1:20 AM</div>
+              <span class="eyebrow eyebrow--light">Verified 5-star callout</span>
+              <div class="spotlight-feature__time">1:20 AM</div>
             </div>
             <blockquote class="spotlight-feature__quote">
               “My man Darryl came all the way out at 1:20am! And got it done for us 10/10 would recommend giving this company a call! THANKS AGAIN DARRYL!”
             </blockquote>
             <div class="spotlight-feature__meta">
-              <span><strong>Hiram Ruiz</strong> &middot; Verified Google Review</span>
-              <span class="mono" style="color: var(--amber-bright);">&#9733;&#9733;&#9733;&#9733;&#9733; 5.0</span>
+              <span><strong>Hiram Ruiz</strong> &middot; Verified Google review</span>
+              <span class="mono" style="color: var(--accent);">&#9733;&#9733;&#9733;&#9733;&#9733; 5.0</span>
             </div>
           </article>
 
           <div class="quote-stack">
             <article class="quote-card">
-              <span class="quote-card__kicker">Friday Night Breaker Rescue &middot; &lt; 12 Hours</span>
+              <span class="quote-card__kicker">Friday night breaker rescue &middot; &lt; 12 hours</span>
               <p class="quote-card__text">
                 “I had a breaker fail on a Friday night. I contacted a few different electricians, but Walton was the only one willing to work on a weekend. Without him, I would have been without power until at least Monday. Instead, things were cleared up within 12 hours.”
               </p>
               <div class="quote-card__author">
-                <span><strong>Craig Williams</strong> &middot; Google Review</span>
-                <span class="mono" style="color: var(--amber-bright);">5.0 &#9733;</span>
+                <span><strong>Craig Williams</strong> &middot; Google review</span>
+                <span class="mono" style="color: var(--accent);">5.0 &#9733;</span>
               </div>
             </article>
 
             <article class="quote-card">
-              <span class="quote-card__kicker">Heavy Vintage Pendant Built From Scratch &middot; 2 Hours</span>
+              <span class="quote-card__kicker">Heavy vintage pendant built from scratch &middot; 2 hours</span>
               <p class="quote-card__text">
                 “Daryl does amazing work and is extremely responsive and professional. I needed help essentially building a light fixture from scratch. He did exactly what I wanted and got it done in two hours. He treated my vintage, and very heavy, pendant lamp with care.”
               </p>
               <div class="quote-card__author">
-                <span><strong>Leah Stein</strong> &middot; Google Review</span>
-                <span class="mono" style="color: var(--amber-bright);">5.0 &#9733;</span>
+                <span><strong>Leah Stein</strong> &middot; Google review</span>
+                <span class="mono" style="color: var(--accent);">5.0 &#9733;</span>
               </div>
             </article>
           </div>
         </div>
 
         <div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px;">
-          <a class="btn btn--primary" href="./reviews.html">Read the Full Client Stories</a>
+          <a class="btn btn--primary" href="./reviews.html">Read the full client stories</a>
           <a class="btn btn--outline-light" href="https://maps.google.com/?cid=9645535354678687237" target="_blank" rel="noopener noreferrer">
-            Verify All 22 Google Reviews &nearr;
+            Verify all 22 Google reviews &nearr;
           </a>
         </div>
       </div>
@@ -490,11 +479,11 @@
     <section class="section section--paper" aria-labelledby="coverage-heading">
       <div class="container coverage-grid">
         <div>
-          <span class="eyebrow">Dispatch Radius &middot; Williamson County</span>
-          <h2 id="coverage-heading" style="margin-top: 10px; font-size: clamp(1.8rem, 3.4vw, 2.55rem);">
-            Dispatched from West Grimes Blvd across Round Rock &amp; neighboring communities.
+          <span class="eyebrow">Dispatch radius &middot; Williamson County</span>
+          <h2 id="coverage-heading" style="margin-top: 12px; font-size: clamp(1.75rem, 3vw, 2.25rem);">
+            Dispatched from West Grimes Blvd across Round Rock &amp; neighboring communities
           </h2>
-          <p class="lead" style="margin-top: 14px;">
+          <p class="lead" style="margin-top: 16px;">
             Operating out of <strong>1301 A W Grimes Blvd, Round Rock, TX 78664</strong> keeps Darryl close to I-35, SH-45, and US-79 — cutting response time for late-night breaker faults and morning fixture installations alike.
           </p>
 
@@ -510,7 +499,7 @@
         </div>
 
         <aside class="dispatch-card" aria-label="Walton Electrical contact details">
-          <span class="eyebrow">Direct Dispatch Base</span>
+          <span class="eyebrow">Direct dispatch base</span>
           <div style="margin-top: 16px;">
             <div class="dispatch-card__row">
               <span class="dispatch-card__label">Company</span>
@@ -521,16 +510,16 @@
               <span class="dispatch-card__value">1301 A W Grimes Blvd, Round Rock, TX 78664</span>
             </div>
             <div class="dispatch-card__row">
-              <span class="dispatch-card__label">24/7 Phone</span>
+              <span class="dispatch-card__label">24/7 phone</span>
               <span class="dispatch-card__value mono"><a href="tel:+15128252873">(512) 825-2873</a></span>
             </div>
             <div class="dispatch-card__row">
-              <span class="dispatch-card__label">Operating Hours</span>
-              <span class="dispatch-card__value mono">Open 24 Hours &middot; 7 Days</span>
+              <span class="dispatch-card__label">Operating hours</span>
+              <span class="dispatch-card__value mono">Open 24 hours &middot; 7 days</span>
             </div>
           </div>
-          <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px;">
-            <a class="btn btn--dark" href="./visit.html">Hours, Map &amp; FAQ</a>
+          <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px;">
+            <a class="btn btn--dark" href="./visit.html">Hours, map &amp; FAQ</a>
             <a class="btn btn--outline" href="https://maps.google.com/?cid=9645535354678687237" target="_blank" rel="noopener noreferrer">Google Maps &nearr;</a>
           </div>
         </aside>
@@ -542,8 +531,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="brand__name" style="color: var(--ink-on-dark); font-size: 1.25rem;">Walton Electrical Services, LLC</div>
-          <p style="margin: 12px 0 0; color: var(--ink-on-dark-muted); font-size: 0.9375rem; max-width: 34ch;">
+          <div class="brand__name" style="color: var(--ink-on-dark); font-size: 1.125rem;">Walton Electrical Services, LLC</div>
+          <p style="margin: 12px 0 0; color: var(--ink-on-dark-muted); font-size: 0.875rem; max-width: 34ch;">
             24/7 residential emergency electrical service, breaker &amp; panel diagnostics, and custom architectural fixture installation in Round Rock, TX.
           </p>
         </div>
@@ -576,7 +565,7 @@
             <li>1301 A W Grimes Blvd</li>
             <li>Round Rock, TX 78664</li>
             <li class="mono"><a href="tel:+15128252873">(512) 825-2873</a></li>
-            <li class="mono" style="color: var(--amber-bright);">Open 24 Hours / 7 Days</li>
+            <li class="mono" style="color: var(--accent);">Open 24 hours / 7 days</li>
           </ul>
         </div>
       </div>

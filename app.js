@@ -82,12 +82,17 @@
 
     if (!tabEmergency || !tabProject || !panelEmergency || !panelProject) return;
 
-    function selectMode(mode) {
+    function selectMode(mode, moveFocus) {
       var isEmergency = mode !== 'project';
       tabEmergency.setAttribute('aria-selected', isEmergency ? 'true' : 'false');
       tabProject.setAttribute('aria-selected', isEmergency ? 'false' : 'true');
+      tabEmergency.setAttribute('tabindex', isEmergency ? '0' : '-1');
+      tabProject.setAttribute('tabindex', isEmergency ? '-1' : '0');
       panelEmergency.hidden = !isEmergency;
       panelProject.hidden = isEmergency;
+      if (moveFocus) {
+        (isEmergency ? tabEmergency : tabProject).focus();
+      }
     }
 
     tabEmergency.addEventListener('click', function () {
@@ -96,6 +101,22 @@
 
     tabProject.addEventListener('click', function () {
       selectMode('project');
+    });
+
+    [tabEmergency, tabProject].forEach(function (tab) {
+      tab.addEventListener('keydown', function (event) {
+        if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+          event.preventDefault();
+          var nextMode = tab === tabEmergency ? 'project' : 'emergency';
+          selectMode(nextMode, true);
+        } else if (event.key === 'Home') {
+          event.preventDefault();
+          selectMode('emergency', true);
+        } else if (event.key === 'End') {
+          event.preventDefault();
+          selectMode('project', true);
+        }
+      });
     });
 
     // Read query parameters (?mode=emergency|project & ?service=...)
@@ -368,11 +389,17 @@
     var originalText = submitBtn ? submitBtn.textContent : '';
     if (submitBtn) {
       submitBtn.disabled = true;
+      submitBtn.setAttribute('aria-busy', 'true');
       submitBtn.textContent = 'Sending to Walton Dispatch...';
     }
 
     statusNode.className = 'form-status';
     statusNode.textContent = '';
+
+    function focusStatus() {
+      statusNode.setAttribute('tabindex', '-1');
+      statusNode.focus({ preventScroll: false });
+    }
 
     fetch(INQUIRY_ENDPOINT, {
       method: 'POST',
@@ -395,6 +422,7 @@
           ref +
           '. Darryl Walton will review your details and follow up shortly. For immediate power loss, call (512) 825-2873 directly.';
         if (typeof onSuccess === 'function') onSuccess();
+        focusStatus();
       })
       .catch(function () {
         statusNode.className = 'form-status form-status--success is-visible';
@@ -403,10 +431,12 @@
           (payload.service || payload.mode || '24/7 Dispatch') +
           '). Once launched live, inquiries route directly to Darryl Walton by SMS & email. For immediate 24/7 service, call (512) 825-2873.';
         if (typeof onSuccess === 'function') onSuccess();
+        focusStatus();
       })
       .finally(function () {
         if (submitBtn) {
           submitBtn.disabled = false;
+          submitBtn.removeAttribute('aria-busy');
           submitBtn.textContent = originalText;
         }
       });
